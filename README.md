@@ -57,14 +57,19 @@ only compare to tariffs with same contract length and price guarantee for simpli
 
 ### Market Overview
 - **Competitors**: ~90 active providers
-- **Geographic coverage**: 10 German towns, 70 gas slots (10 towns × 7 consumption levels), 40 electricity slots (10 towns × 4 levels)
+- **Geographic coverage**: 10 German towns, 160 gas slots (10 towns × 16 consumption levels), 100 electricity slots (10 towns × 10 levels)
 - **Ranking metric**: Within each postcode × consumption level, we rank our price against all competitor prices (lower rank = cheaper)
-
 
 | energy_type | slots | avg_n_competitors | median_rank | median_percentile | pct_top_quartile | pct_bottom_quartile |
 |-------------|-------|-------------------|-------------|-------------------|------------------|----------------------|
 | ELECTRICITY | 100   | 32.6              | 7.5         | 80.3              | 58.0             | 0.0                  |
 | GAS         | 160   | 29.6              | 21.0        | 34.4              | 27.5             | 45.6                 |
+
+- **Slots** = number of market slots (postcode × consumption level combinations)
+- **Median Rank** = middle rank position across all slots (lower = better)
+- **Median Percentile** = what fraction of competitors we're cheaper than (higher = better)
+- **% Top Quartile** = fraction of slots where we're in top 25% (higher = better)
+- **% Bottom Quartile** = fraction of slots where we're in bottom 25% (lower = better)
 
 #### Gas
 Octopus Energy has multiple consumption bands per post code which also vary by post code
