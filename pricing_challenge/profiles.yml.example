@@ -1,0 +1,7 @@
+pricing_challenge:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: target/pricing.duckdb
+      threads: 4
